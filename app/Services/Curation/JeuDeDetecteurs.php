@@ -49,7 +49,7 @@ use Throwable;
  * texte à son ancrage, et le numéro pour D1 et D2), jamais à chaque passage
  * planifié sur un texte inchangé.
  *
- * Le contrôle referme aussi ce qu'il a posé et ne retrouve plus (API-021,
+ * Le contrôle referme aussi ce qu'il a posé et ne retrouve plus (API-023,
  * dashboard#253) : un signalement `conformite` ouvert dont le détecteur,
  * exécuté sans erreur, ne trouve plus le défaut à ce document et cet article
  * est résolu avec `anchor.fermeture = defaut_disparu`. Seule cette source est
@@ -120,7 +120,7 @@ class JeuDeDetecteurs
      * comportement brut de la requête SQL v2 — c'est ce qui rend la
      * comparaison de compteurs valide.
      *
-     * Le contrôle referme aussi ce qu'il a posé et ne retrouve plus (API-021) :
+     * Le contrôle referme aussi ce qu'il a posé et ne retrouve plus (API-023) :
      * voir `refermerSignalementsPerimes()`.
      */
     public function controler(LegalDocument $document, ?string $version = null, bool $dryRun = false): DocumentControleRun

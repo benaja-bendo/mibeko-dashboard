@@ -6,7 +6,7 @@ use App\Models\Article;
 
 /**
  * Détecteurs dont l'anomalie est une propriété du NUMÉRO d'article (D1, D2),
- * pas de son texte (API-021). L'empreinte d'une exception résolue porte donc
+ * pas de son texte (API-023). L'empreinte d'une exception résolue porte donc
  * le numéro : changer le numéro invalide l'exception même si le texte est
  * resté le même, sans quoi un numéro encore fautif, mais différent de celui
  * que l'humain avait examiné, resterait « fidèle à la source ». Le contenu y
